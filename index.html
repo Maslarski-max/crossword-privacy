@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword Arena – Privacy Policy</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1b1b21; }
+h1, h2 { line-height: 1.25; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #c6c5d0; padding: .5rem; text-align: left; vertical-align: top; }
+@media (prefers-color-scheme: dark) { body { background: #131318; color: #e4e1e9; } th, td { border-color: #46464f; } a { color: #b9c3ff; } }
+</style>
+</head>
+<body>
+<h1>Crossword Arena – Privacy Policy</h1>
+<p><em>Last updated: 27 November 2026.</em></p>
+
+<p>Crossword Arena ("the app") is developed by <strong>Zandi Lab</strong>. This policy explains what data the app
+handles. The game is fully playable offline.</p>
+
+<h2>Data stored on your device</h2>
+<p>Your puzzle progress, board contents, scores, coin balance, daily-streak history and settings are stored locally on
+your device. They are included in Android's encrypted device backup and device-to-device transfer so you don't lose
+progress when you change phones. Your puzzle progress and coin balance stay on your device and are not sent to us.</p>
+
+<h2>Online features (leaderboard, tournaments, 1v1 and live rooms)</h2>
+<p>When you open the start screen, the Leaderboard or the Tournaments, 1v1 and Rooms screen, the app signs you in
+anonymously with Firebase Authentication (no account, e-mail or password). On the online screens it stores the following in
+Google Cloud Firestore so other players can see it: a random anonymous user ID, a display name, your total points, the
+number of Classic levels you solved, your number of Arena wins, your tournament, 1v1 and live-room results (score and
+solve time), the 1v1 invitations you send or receive, and the live rooms you create or join (room code, the players'
+display names, and the room's result list). The display name is the name you choose in the app, otherwise your
+Google Play Games name if you are signed in to Play Games, otherwise "Player" followed by four characters of your
+anonymous ID. Because you can type your own display name, other players see exactly what you enter. These entries are
+visible to other players of the app. No other personal data, such as location, contacts or advertising ID, is collected.</p>
+<p>There is no chat in the app; players only see each other's display names and results.</p>
+<p>You can stop using these features at any time. To have your online entries deleted, contact us at the address below
+and send us your display name and the approximate date you played.</p>
+
+<h2>Notifications</h2>
+<p>If you allow notifications, the app uses Firebase Cloud Messaging to tell you when another player invites you to a 1v1
+or accepts your challenge. For this the app stores a notification token (a random identifier of your app installation
+that Google creates) together with your anonymous user ID in Cloud Firestore. Only our Cloud Functions read it, to deliver
+the notification; other players cannot read it, and it is never used for advertising. "Invite to everyone" never sends a
+notification. You can turn notifications off at any time in Android's app settings.</p>
+
+<h2>Third-party services</h2>
+<table>
+<tr><th>Service</th><th>Purpose</th><th>Data processed</th></tr>
+<tr><td>Firebase Cloud Messaging and Cloud Functions</td><td>Delivering invite and challenge notifications</td>
+<td>Notification token, anonymous user ID, the display name of the player who invited you.</td></tr>
+<tr><td>Firebase Analytics</td><td>Understanding which features are used (e.g. puzzle started/completed, hints used)</td>
+<td>App-instance ID, device and app information, usage events. No advertising ID or ad signals.</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Diagnosing crashes</td>
+<td>Crash traces, device model, OS version, app-instance ID.</td></tr>
+<tr><td>Google Play Integrity</td><td>Detecting tampered copies of the app (only if enabled)</td>
+<td>Device and app integrity signals.</td></tr>
+<tr><td>Google Play Games Services</td><td>Optional sign-in with your Google Play Games profile</td>
+<td>We read only your display name to show it on the start screen. While you are signed in, the app sends
+two totals to Play Games leaderboards: Classic levels solved and Arena wins, and unlocks the Level 100, Level 350 and Level 720 achievements
+after 100, 350 and 720 Classic level solves, respectively. Google handles sign-in, leaderboards and achievements under
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We store and send no Play Games
+data to our own servers; the app has none.</td></tr>
+</table>
+<p>Data collected by these services is encrypted in transit and processed by Google under
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li>Delete all local game data by clearing the app's storage or uninstalling the app.</li>
+<li>To request deletion of analytics or crash data associated with your app instance, contact us at the address below.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+
+<h2>Contact</h2>
+<p>zarko612@gmail.com</p>
+</body>
+</html>
