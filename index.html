@@ -38,8 +38,8 @@ visible to other players of the app. No other personal data, such as location, c
 <p>You can stop using these features at any time. To have your online entries deleted, contact us at the address below
 and send us your display name and the approximate date you played.</p>
 
-<h2>Notifications</h2>
-<p>If you allow notifications, the app uses Firebase Cloud Messaging to tell you when another player invites you to a 1v1
+<h2>Notifications (Android only)</h2>
+<p>The iPhone version does not send notifications. On Android, if you allow notifications, the app uses Firebase Cloud Messaging to tell you when another player invites you to a 1v1
 or accepts your challenge. For this the app stores a notification token (a random identifier of your app installation
 that Google creates) together with your anonymous user ID in Cloud Firestore. Only our Cloud Functions read it, to deliver
 the notification; other players cannot read it, and it is never used for advertising. "Invite to everyone" never sends a
